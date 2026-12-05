@@ -1,14 +1,14 @@
 {
-  "version": "2.8.2",
-  "title": "Bản cập nhật luaVietsup v2.8.2",
+  "version": "2.8.3",
+  "title": "Bản cập nhật luaVietsup v2.8.3",
   "release_date": "2026-12-06",
   "type": "patch",
-  "download_url": "https://raw.githubusercontent.com/Hoatokisaki/vietsub/main/luaVietsup_Patch_2.8.2.zip",
-  "sha256": "8e33a81e8ecbaf6646aca8a5f85e221e2f1c91a9e40ceae545fbfe9cfa4bd802",
-  "size_mb": 2.54,
+  "download_url": "https://raw.githubusercontent.com/Hoatokisaki/vietsub/main/luaVietsup_Patch_2.8.3.zip",
+  "sha256": "271e51b8e0ce470a7bff42484171627e339e403c3cfc2fa45ed596c60ae40f5d",
+  "size_mb": 2.6,
   "cumulative_from": "2.8",
   "deleted_files": [],
-  "changelog": "• Khắc phục triệt để lỗi nút Cập nhật nhận nhầm tiến trình hệ thống Windows ('Registry', 'MemCompression') làm chặn nâng cấp & ngắt lvs_mcp.exe oan.\n• Sửa dứt điểm lỗi bóc chữ OCR (d3d11va / cuda / cpu) dừng giữa chừng hoặc mất phụ đề sau mốc video gộp đổi độ phân giải (ví dụ 1920x1080 <-> 1280x720).\n• Tự động tính lại vùng crop theo tỷ lệ khung hình mới, tự chuyển sang giải mã CPU nối tiếp nếu GPU dừng sớm, và lưu lịch sử resolution_changes vào source.json + nhật ký.\n• Bảo vệ bước Xuất video (Render blur/delogo/inpaint) và bước Nghe Whisper không bị văng khi video gộp đổi kích thước giữa chừng; cảnh báo InfoBar nếu độ phủ phụ đề < 20%.\n• Gọn gàng khung Nhật ký tiến trình: cập nhật % bóc phụ đề, dịch, đồng bộ giọng đọc và xuất video trên duy nhất 1 dòng.",
+  "changelog": "• Sửa dứt điểm lỗi bản dịch bị dính thẻ [số thứ tự] lặp ở đầu câu (ví dụ [2161] ...) khiến TTS đọc luôn con số và gây bóc lại / rút gọn oan ở bước Tạo Voice.\n• Bổ sung 3 lớp phòng vệ độc lập: bộ tách phản hồi lvs_core::translate cắt mọi thẻ [id] lặp, chốt chặn trước khi lưu checkpoint/SRT, và chốt chặn trước TTS (normalized_spoken), đồng thời giữ nguyên 100% các câu hợp lệ bắt đầu bằng [chữ...] như [Đinh! Hoàn thành nhiệm vụ.].\n• Tối ưu Prompt chống lặp thẻ [id], ghi nhật ký thống kê từng lô dịch & lưu phản hồi gốc khi có dòng bất thường vào Data/Logs/translate_raw_anomalies.jsonl.\n• Tự động dọn sạch thẻ [số] bị dính trong các dự án cũ ngay khi mở dự án hoặc bấm Tạo Voice (kèm tùy chọn chuột phải trên nút '2. Dịch').",
   "patches": [
     {
       "version": "2.8.1",
@@ -29,6 +29,16 @@
       "deleted_files": [],
       "release_date": "2026-12-06",
       "changelog": "• Khắc phục triệt để lỗi nút Cập nhật nhận nhầm tiến trình hệ thống Windows ('Registry', 'MemCompression') làm chặn nâng cấp & ngắt lvs_mcp.exe oan.\n• Sửa dứt điểm lỗi bóc chữ OCR (d3d11va / cuda / cpu) dừng giữa chừng hoặc mất phụ đề sau mốc video gộp đổi độ phân giải (ví dụ 1920x1080 <-> 1280x720).\n• Tự động tính lại vùng crop theo tỷ lệ khung hình mới, tự chuyển sang giải mã CPU nối tiếp nếu GPU dừng sớm, và lưu lịch sử resolution_changes vào source.json + nhật ký.\n• Bảo vệ bước Xuất video (Render blur/delogo/inpaint) và bước Nghe Whisper không bị văng khi video gộp đổi kích thước giữa chừng; cảnh báo InfoBar nếu độ phủ phụ đề < 20%.\n• Gọn gàng khung Nhật ký tiến trình: cập nhật % bóc phụ đề, dịch, đồng bộ giọng đọc và xuất video trên duy nhất 1 dòng."
+    },
+    {
+      "version": "2.8.3",
+      "download_url": "https://raw.githubusercontent.com/Hoatokisaki/vietsub/main/luaVietsup_Patch_2.8.3.zip",
+      "sha256": "271e51b8e0ce470a7bff42484171627e339e403c3cfc2fa45ed596c60ae40f5d",
+      "size_mb": 2.6,
+      "cumulative_from": "2.8",
+      "deleted_files": [],
+      "release_date": "2026-12-06",
+      "changelog": "• Sửa dứt điểm lỗi bản dịch bị dính thẻ [số thứ tự] lặp ở đầu câu (ví dụ [2161] ...) khiến TTS đọc luôn con số và gây bóc lại / rút gọn oan ở bước Tạo Voice.\n• Bổ sung 3 lớp phòng vệ độc lập: bộ tách phản hồi lvs_core::translate cắt mọi thẻ [id] lặp, chốt chặn trước khi lưu checkpoint/SRT, và chốt chặn trước TTS (normalized_spoken), đồng thời giữ nguyên 100% các câu hợp lệ bắt đầu bằng [chữ...] như [Đinh! Hoàn thành nhiệm vụ.].\n• Tối ưu Prompt chống lặp thẻ [id], ghi nhật ký thống kê từng lô dịch & lưu phản hồi gốc khi có dòng bất thường vào Data/Logs/translate_raw_anomalies.jsonl.\n• Tự động dọn sạch thẻ [số] bị dính trong các dự án cũ ngay khi mở dự án hoặc bấm Tạo Voice (kèm tùy chọn chuột phải trên nút '2. Dịch')."
     }
   ]
 }
