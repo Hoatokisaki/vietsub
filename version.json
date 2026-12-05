@@ -4,11 +4,11 @@
   "release_date": "2026-12-06",
   "type": "patch",
   "download_url": "https://raw.githubusercontent.com/Hoatokisaki/vietsub/main/luaVietsup_Patch_2.8.3.zip",
-  "sha256": "271e51b8e0ce470a7bff42484171627e339e403c3cfc2fa45ed596c60ae40f5d",
-  "size_mb": 2.6,
+  "sha256": "ab58f75279a07c4f731d6b4ffd53795e767706ffe03eedc898e564f1ad6aa554",
+  "size_mb": 2.61,
   "cumulative_from": "2.8",
   "deleted_files": [],
-  "changelog": "• Sửa dứt điểm lỗi bản dịch bị dính thẻ [số thứ tự] lặp ở đầu câu (ví dụ [2161] ...) khiến TTS đọc luôn con số và gây bóc lại / rút gọn oan ở bước Tạo Voice.\n• Bổ sung 3 lớp phòng vệ độc lập: bộ tách phản hồi lvs_core::translate cắt mọi thẻ [id] lặp, chốt chặn trước khi lưu checkpoint/SRT, và chốt chặn trước TTS (normalized_spoken), đồng thời giữ nguyên 100% các câu hợp lệ bắt đầu bằng [chữ...] như [Đinh! Hoàn thành nhiệm vụ.].\n• Tối ưu Prompt chống lặp thẻ [id], ghi nhật ký thống kê từng lô dịch & lưu phản hồi gốc khi có dòng bất thường vào Data/Logs/translate_raw_anomalies.jsonl.\n• Tự động dọn sạch thẻ [số] bị dính trong các dự án cũ ngay khi mở dự án hoặc bấm Tạo Voice (kèm tùy chọn chuột phải trên nút '2. Dịch').",
+  "changelog": "• Sửa dứt điểm lỗi Xuất video báo 'The filename or extension is too long. (os error 206)' và lỗi giới hạn độ sâu setpts ('Missing ) or too many args') trên video dài có 100–565+ đoạn làm chậm (ghi bộ lọc ra graph file tạm với -filter_complex_script và chuyển setpts sang tổng phẳng clip() trên cả GPU NVENC, CPU libx264 và Inpaint Y4M).\n• Sửa dứt điểm lỗi bản dịch bị dính thẻ [số thứ tự] lặp ở đầu câu (ví dụ [2161] ...) khiến TTS đọc luôn con số và gây bóc lại / rút gọn oan ở bước Tạo Voice.\n• Bổ sung 3 lớp phòng vệ độc lập chống dính thẻ [số] (bộ tách phản hồi lvs_core::translate, chốt chặn trước khi lưu checkpoint/SRT, chốt chặn trước TTS normalized_spoken), bảo toàn 100% các câu hợp lệ bắt đầu bằng [chữ...] như [Đinh! Hoàn thành nhiệm vụ.].\n• Tối ưu Prompt chống lặp thẻ [id], ghi nhật ký chẩn đoán từng lô dịch & từng lần xuất video (Data/Logs/translate_raw_anomalies.jsonl, render_diagnostics.log), và tự động dọn sạch thẻ [số] cho các dự án cũ ngay khi mở dự án.",
   "patches": [
     {
       "version": "2.8.1",
@@ -33,12 +33,12 @@
     {
       "version": "2.8.3",
       "download_url": "https://raw.githubusercontent.com/Hoatokisaki/vietsub/main/luaVietsup_Patch_2.8.3.zip",
-      "sha256": "271e51b8e0ce470a7bff42484171627e339e403c3cfc2fa45ed596c60ae40f5d",
-      "size_mb": 2.6,
+      "sha256": "ab58f75279a07c4f731d6b4ffd53795e767706ffe03eedc898e564f1ad6aa554",
+      "size_mb": 2.61,
       "cumulative_from": "2.8",
       "deleted_files": [],
       "release_date": "2026-12-06",
-      "changelog": "• Sửa dứt điểm lỗi bản dịch bị dính thẻ [số thứ tự] lặp ở đầu câu (ví dụ [2161] ...) khiến TTS đọc luôn con số và gây bóc lại / rút gọn oan ở bước Tạo Voice.\n• Bổ sung 3 lớp phòng vệ độc lập: bộ tách phản hồi lvs_core::translate cắt mọi thẻ [id] lặp, chốt chặn trước khi lưu checkpoint/SRT, và chốt chặn trước TTS (normalized_spoken), đồng thời giữ nguyên 100% các câu hợp lệ bắt đầu bằng [chữ...] như [Đinh! Hoàn thành nhiệm vụ.].\n• Tối ưu Prompt chống lặp thẻ [id], ghi nhật ký thống kê từng lô dịch & lưu phản hồi gốc khi có dòng bất thường vào Data/Logs/translate_raw_anomalies.jsonl.\n• Tự động dọn sạch thẻ [số] bị dính trong các dự án cũ ngay khi mở dự án hoặc bấm Tạo Voice (kèm tùy chọn chuột phải trên nút '2. Dịch')."
+      "changelog": "• Sửa dứt điểm lỗi Xuất video báo 'The filename or extension is too long. (os error 206)' và lỗi giới hạn độ sâu setpts ('Missing ) or too many args') trên video dài có 100–565+ đoạn làm chậm (ghi bộ lọc ra graph file tạm với -filter_complex_script và chuyển setpts sang tổng phẳng clip() trên cả GPU NVENC, CPU libx264 và Inpaint Y4M).\n• Sửa dứt điểm lỗi bản dịch bị dính thẻ [số thứ tự] lặp ở đầu câu (ví dụ [2161] ...) khiến TTS đọc luôn con số và gây bóc lại / rút gọn oan ở bước Tạo Voice.\n• Bổ sung 3 lớp phòng vệ độc lập chống dính thẻ [số] (bộ tách phản hồi lvs_core::translate, chốt chặn trước khi lưu checkpoint/SRT, chốt chặn trước TTS normalized_spoken), bảo toàn 100% các câu hợp lệ bắt đầu bằng [chữ...] như [Đinh! Hoàn thành nhiệm vụ.].\n• Tối ưu Prompt chống lặp thẻ [id], ghi nhật ký chẩn đoán từng lô dịch & từng lần xuất video (Data/Logs/translate_raw_anomalies.jsonl, render_diagnostics.log), và tự động dọn sạch thẻ [số] cho các dự án cũ ngay khi mở dự án."
     }
   ]
 }
