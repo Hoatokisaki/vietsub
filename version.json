@@ -1,14 +1,14 @@
 {
-  "version": "2.8.1",
-  "title": "Bản cập nhật luaVietsup v2.8.1",
+  "version": "2.8.2",
+  "title": "Bản cập nhật luaVietsup v2.8.2",
   "release_date": "2026-12-06",
   "type": "patch",
-  "download_url": "https://raw.githubusercontent.com/Hoatokisaki/vietsub/main/luaVietsup_Patch_2.8.1.zip",
-  "sha256": "de6e8ef0d4adddcb061fb51ab4cb31b25cf4ed7b5356a0b7dc40900528348e55",
-  "size_mb": 0.1,
+  "download_url": "https://raw.githubusercontent.com/Hoatokisaki/vietsub/main/luaVietsup_Patch_2.8.2.zip",
+  "sha256": "e4919aefb0b75802277e48e821b031a900c7d9bb4da99f2d1e5974c8f77d7d46",
+  "size_mb": 2.53,
   "cumulative_from": "2.8",
   "deleted_files": [],
-  "changelog": "• Sửa dứt điểm lỗi bấm nút 'Bắt đầu tự động' và nút 'Tạo Voice' trên bản cài gọn nhẹ.\n• Tự động chọn sẵn Bóc chữ hình ảnh PP-OCRv4 tích hợp trên máy mới cài trắng.\n• Khắc phục lỗi cập nhật thất bại khi lvs_mcp.exe đang chạy nền dưới AI Agent (ZCode, Claude, Cursor...); chỉ chép tệp thay đổi SHA-256, tự dọn thư mục %TEMP% và tự mở lại app nếu hoàn tác.\n• Nâng cấp Cập nhật Online 1 chạm: hỗ trợ tải nối tiếp/cộng dồn nhiều phiên bản, kiểm tra SHA-256 & báo cáo chi tiết tiếng Việt.",
+  "changelog": "• Sửa dứt điểm lỗi bóc chữ OCR (d3d11va / cuda / cpu) dừng giữa chừng hoặc mất phụ đề sau mốc video gộp đổi độ phân giải (ví dụ 1920x1080 <-> 1280x720).\n• Tự động tính lại vùng crop theo tỷ lệ khung hình mới, tự chuyển sang giải mã CPU nối tiếp nếu GPU dừng sớm, và lưu lịch sử resolution_changes vào source.json + nhật ký.\n• Bảo vệ bước Xuất video (Render blur/delogo/inpaint) và bước Nghe Whisper không bị văng khi video gộp đổi kích thước/tần số âm thanh giữa chừng.\n• Hiện cảnh báo InfoBar trực quan nếu thời lượng có phụ đề phủ dưới 20% video.\n• Gọn gàng khung Nhật ký tiến trình: cập nhật % bóc phụ đề, dịch, đồng bộ giọng đọc và xuất video trên duy nhất 1 dòng.",
   "patches": [
     {
       "version": "2.8.1",
@@ -19,6 +19,16 @@
       "deleted_files": [],
       "release_date": "2026-12-06",
       "changelog": "• Sửa dứt điểm lỗi bấm nút 'Bắt đầu tự động' và nút 'Tạo Voice' trên bản cài gọn nhẹ.\n• Tự động chọn sẵn Bóc chữ hình ảnh PP-OCRv4 tích hợp trên máy mới cài trắng.\n• Khắc phục lỗi cập nhật thất bại khi lvs_mcp.exe đang chạy nền dưới AI Agent (ZCode, Claude, Cursor...); chỉ chép tệp thay đổi SHA-256, tự dọn thư mục %TEMP% và tự mở lại app nếu hoàn tác.\n• Nâng cấp Cập nhật Online 1 chạm: hỗ trợ tải nối tiếp/cộng dồn nhiều phiên bản, kiểm tra SHA-256 & báo cáo chi tiết tiếng Việt."
+    },
+    {
+      "version": "2.8.2",
+      "download_url": "https://raw.githubusercontent.com/Hoatokisaki/vietsub/main/luaVietsup_Patch_2.8.2.zip",
+      "sha256": "e4919aefb0b75802277e48e821b031a900c7d9bb4da99f2d1e5974c8f77d7d46",
+      "size_mb": 2.53,
+      "cumulative_from": "2.8",
+      "deleted_files": [],
+      "release_date": "2026-12-06",
+      "changelog": "• Sửa dứt điểm lỗi bóc chữ OCR (d3d11va / cuda / cpu) dừng giữa chừng hoặc mất phụ đề sau mốc video gộp đổi độ phân giải (ví dụ 1920x1080 <-> 1280x720).\n• Tự động tính lại vùng crop theo tỷ lệ khung hình mới, tự chuyển sang giải mã CPU nối tiếp nếu GPU dừng sớm, và lưu lịch sử resolution_changes vào source.json + nhật ký.\n• Bảo vệ bước Xuất video (Render blur/delogo/inpaint) và bước Nghe Whisper không bị văng khi video gộp đổi kích thước/tần số âm thanh giữa chừng.\n• Hiện cảnh báo InfoBar trực quan nếu thời lượng có phụ đề phủ dưới 20% video.\n• Gọn gàng khung Nhật ký tiến trình: cập nhật % bóc phụ đề, dịch, đồng bộ giọng đọc và xuất video trên duy nhất 1 dòng."
     }
   ]
 }
