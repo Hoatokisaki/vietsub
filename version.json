@@ -4,11 +4,11 @@
   "release_date": "2026-12-06",
   "type": "patch",
   "download_url": "https://raw.githubusercontent.com/Hoatokisaki/vietsub/main/luaVietsup_Patch_2.8.2.zip",
-  "sha256": "e4919aefb0b75802277e48e821b031a900c7d9bb4da99f2d1e5974c8f77d7d46",
-  "size_mb": 2.53,
+  "sha256": "8e33a81e8ecbaf6646aca8a5f85e221e2f1c91a9e40ceae545fbfe9cfa4bd802",
+  "size_mb": 2.54,
   "cumulative_from": "2.8",
   "deleted_files": [],
-  "changelog": "• Sửa dứt điểm lỗi bóc chữ OCR (d3d11va / cuda / cpu) dừng giữa chừng hoặc mất phụ đề sau mốc video gộp đổi độ phân giải (ví dụ 1920x1080 <-> 1280x720).\n• Tự động tính lại vùng crop theo tỷ lệ khung hình mới, tự chuyển sang giải mã CPU nối tiếp nếu GPU dừng sớm, và lưu lịch sử resolution_changes vào source.json + nhật ký.\n• Bảo vệ bước Xuất video (Render blur/delogo/inpaint) và bước Nghe Whisper không bị văng khi video gộp đổi kích thước/tần số âm thanh giữa chừng.\n• Hiện cảnh báo InfoBar trực quan nếu thời lượng có phụ đề phủ dưới 20% video.\n• Gọn gàng khung Nhật ký tiến trình: cập nhật % bóc phụ đề, dịch, đồng bộ giọng đọc và xuất video trên duy nhất 1 dòng.",
+  "changelog": "• Khắc phục triệt để lỗi nút Cập nhật nhận nhầm tiến trình hệ thống Windows ('Registry', 'MemCompression') làm chặn nâng cấp & ngắt lvs_mcp.exe oan.\n• Sửa dứt điểm lỗi bóc chữ OCR (d3d11va / cuda / cpu) dừng giữa chừng hoặc mất phụ đề sau mốc video gộp đổi độ phân giải (ví dụ 1920x1080 <-> 1280x720).\n• Tự động tính lại vùng crop theo tỷ lệ khung hình mới, tự chuyển sang giải mã CPU nối tiếp nếu GPU dừng sớm, và lưu lịch sử resolution_changes vào source.json + nhật ký.\n• Bảo vệ bước Xuất video (Render blur/delogo/inpaint) và bước Nghe Whisper không bị văng khi video gộp đổi kích thước giữa chừng; cảnh báo InfoBar nếu độ phủ phụ đề < 20%.\n• Gọn gàng khung Nhật ký tiến trình: cập nhật % bóc phụ đề, dịch, đồng bộ giọng đọc và xuất video trên duy nhất 1 dòng.",
   "patches": [
     {
       "version": "2.8.1",
@@ -23,12 +23,12 @@
     {
       "version": "2.8.2",
       "download_url": "https://raw.githubusercontent.com/Hoatokisaki/vietsub/main/luaVietsup_Patch_2.8.2.zip",
-      "sha256": "e4919aefb0b75802277e48e821b031a900c7d9bb4da99f2d1e5974c8f77d7d46",
-      "size_mb": 2.53,
+      "sha256": "8e33a81e8ecbaf6646aca8a5f85e221e2f1c91a9e40ceae545fbfe9cfa4bd802",
+      "size_mb": 2.54,
       "cumulative_from": "2.8",
       "deleted_files": [],
       "release_date": "2026-12-06",
-      "changelog": "• Sửa dứt điểm lỗi bóc chữ OCR (d3d11va / cuda / cpu) dừng giữa chừng hoặc mất phụ đề sau mốc video gộp đổi độ phân giải (ví dụ 1920x1080 <-> 1280x720).\n• Tự động tính lại vùng crop theo tỷ lệ khung hình mới, tự chuyển sang giải mã CPU nối tiếp nếu GPU dừng sớm, và lưu lịch sử resolution_changes vào source.json + nhật ký.\n• Bảo vệ bước Xuất video (Render blur/delogo/inpaint) và bước Nghe Whisper không bị văng khi video gộp đổi kích thước/tần số âm thanh giữa chừng.\n• Hiện cảnh báo InfoBar trực quan nếu thời lượng có phụ đề phủ dưới 20% video.\n• Gọn gàng khung Nhật ký tiến trình: cập nhật % bóc phụ đề, dịch, đồng bộ giọng đọc và xuất video trên duy nhất 1 dòng."
+      "changelog": "• Khắc phục triệt để lỗi nút Cập nhật nhận nhầm tiến trình hệ thống Windows ('Registry', 'MemCompression') làm chặn nâng cấp & ngắt lvs_mcp.exe oan.\n• Sửa dứt điểm lỗi bóc chữ OCR (d3d11va / cuda / cpu) dừng giữa chừng hoặc mất phụ đề sau mốc video gộp đổi độ phân giải (ví dụ 1920x1080 <-> 1280x720).\n• Tự động tính lại vùng crop theo tỷ lệ khung hình mới, tự chuyển sang giải mã CPU nối tiếp nếu GPU dừng sớm, và lưu lịch sử resolution_changes vào source.json + nhật ký.\n• Bảo vệ bước Xuất video (Render blur/delogo/inpaint) và bước Nghe Whisper không bị văng khi video gộp đổi kích thước giữa chừng; cảnh báo InfoBar nếu độ phủ phụ đề < 20%.\n• Gọn gàng khung Nhật ký tiến trình: cập nhật % bóc phụ đề, dịch, đồng bộ giọng đọc và xuất video trên duy nhất 1 dòng."
     }
   ]
 }
