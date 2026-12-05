@@ -4,21 +4,21 @@
   "release_date": "2026-12-06",
   "type": "patch",
   "download_url": "https://raw.githubusercontent.com/Hoatokisaki/vietsub/main/luaVietsup_Patch_2.8.1.zip",
-  "sha256": "a630a1719641217320ebaa31c7c1b56ae7c0e86e06d26996661fb7951bd54cc8",
-  "size_mb": 3.79,
+  "sha256": "de6e8ef0d4adddcb061fb51ab4cb31b25cf4ed7b5356a0b7dc40900528348e55",
+  "size_mb": 0.1,
   "cumulative_from": "2.8",
   "deleted_files": [],
-  "changelog": "• Sửa dứt điểm lỗi bấm nút 'Bắt đầu tự động' không phản hồi trên bản cài gọn nhẹ.\n• Tự động chọn sẵn Bóc chữ hình ảnh PP-OCRv4 tích hợp trên máy mới cài trắng.\n• Ghi nhật ký lỗi giao diện ra %LOCALAPPDATA%\\luaVietsup\\Logs\\ui_errors.log.\n• Nâng cấp Cập nhật Online 1 chạm: hỗ trợ tải nối tiếp/cộng dồn nhiều phiên bản, kiểm tra SHA-256 & tự động hoàn tác nếu lỗi.",
+  "changelog": "• Sửa dứt điểm lỗi bấm nút 'Bắt đầu tự động' và nút 'Tạo Voice' trên bản cài gọn nhẹ.\n• Tự động chọn sẵn Bóc chữ hình ảnh PP-OCRv4 tích hợp trên máy mới cài trắng.\n• Khắc phục lỗi cập nhật thất bại khi lvs_mcp.exe đang chạy nền dưới AI Agent (ZCode, Claude, Cursor...); chỉ chép tệp thay đổi SHA-256, tự dọn thư mục %TEMP% và tự mở lại app nếu hoàn tác.\n• Nâng cấp Cập nhật Online 1 chạm: hỗ trợ tải nối tiếp/cộng dồn nhiều phiên bản, kiểm tra SHA-256 & báo cáo chi tiết tiếng Việt.",
   "patches": [
     {
       "version": "2.8.1",
       "download_url": "https://raw.githubusercontent.com/Hoatokisaki/vietsub/main/luaVietsup_Patch_2.8.1.zip",
-      "sha256": "a630a1719641217320ebaa31c7c1b56ae7c0e86e06d26996661fb7951bd54cc8",
-      "size_mb": 3.79,
+      "sha256": "de6e8ef0d4adddcb061fb51ab4cb31b25cf4ed7b5356a0b7dc40900528348e55",
+      "size_mb": 0.1,
       "cumulative_from": "2.8",
       "deleted_files": [],
       "release_date": "2026-12-06",
-      "changelog": "• Sửa dứt điểm lỗi bấm nút 'Bắt đầu tự động' không phản hồi trên bản cài gọn nhẹ.\n• Tự động chọn sẵn Bóc chữ hình ảnh PP-OCRv4 tích hợp trên máy mới cài trắng.\n• Ghi nhật ký lỗi giao diện ra %LOCALAPPDATA%\\luaVietsup\\Logs\\ui_errors.log.\n• Nâng cấp Cập nhật Online 1 chạm: hỗ trợ tải nối tiếp/cộng dồn nhiều phiên bản, kiểm tra SHA-256 & tự động hoàn tác nếu lỗi."
+      "changelog": "• Sửa dứt điểm lỗi bấm nút 'Bắt đầu tự động' và nút 'Tạo Voice' trên bản cài gọn nhẹ.\n• Tự động chọn sẵn Bóc chữ hình ảnh PP-OCRv4 tích hợp trên máy mới cài trắng.\n• Khắc phục lỗi cập nhật thất bại khi lvs_mcp.exe đang chạy nền dưới AI Agent (ZCode, Claude, Cursor...); chỉ chép tệp thay đổi SHA-256, tự dọn thư mục %TEMP% và tự mở lại app nếu hoàn tác.\n• Nâng cấp Cập nhật Online 1 chạm: hỗ trợ tải nối tiếp/cộng dồn nhiều phiên bản, kiểm tra SHA-256 & báo cáo chi tiết tiếng Việt."
     }
   ]
 }
